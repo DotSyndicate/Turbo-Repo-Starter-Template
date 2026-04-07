@@ -1,2 +1,2 @@
-export * from "./utils-const";
-export * from "./utils-function";
+export * from "./utilsConst";
+export * from "./utilsFunction";
